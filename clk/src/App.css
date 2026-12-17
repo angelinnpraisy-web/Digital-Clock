@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Saira:ital,wdth,wght@0,93.6,100..900;1,93.6,100..900&family=Share+Tech&display=swap');
+
+*{
+  font-family: "Saira", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.wholeContainer{
+  background-color:rgb(110, 22, 40);
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.details{
+  text-align: center;
+  background-color:rgb(199, 217, 232);
+  padding: 48px 44px;
+  width: 460px;
+  min-height: 220px;
+  max-width: calc(100% - 64px);
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  border-radius: 18px;
+  box-shadow:
+    0 20px 45px rgba(20, 13, 1, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.details:hover{
+  transform: translateY(-6px) scale(1.015);
+  box-shadow:
+    0 28px 55px rgba(20, 13, 1, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+.details h1{
+  font-size: 38px;
+  color:rgb(110, 22, 40);
+  letter-spacing: 2px;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.8);
+  margin-bottom: 12px;
+}
+.details h2{
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 12px;
+  font-size: clamp(46px, 6vw, 64px);
+  color:rgb(20, 13, 1);
+  text-shadow:
+    3px 3px 0 rgba(255, 255, 255, 0.45),
+    0 8px 18px rgba(20, 13, 1, 0.18);
+  letter-spacing: 3px;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+.details h2 .period{
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+.details h4{
+  font-weight: 400;
+  font-style:oblique;
+  color:grey;
+  margin-top: 14px;
+  letter-spacing: 1px;
+}
